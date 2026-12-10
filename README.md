@@ -1,6 +1,6 @@
 <div align="center">
 
-# ðŸ“¥ EduSaaS Downloads â€” Official Installers & Releases
+# 📥 EduSaaS Downloads — Official Installers & Releases
 
 **Official public distribution hub for EduSaaS Offline School Management ERP (Windows) and EduSaaS Mobile (Android).**
 
@@ -12,9 +12,9 @@
 
 ---
 
-## ðŸš€ Quick Download
+## 🚀 Quick Download
 
-ðŸ‘‰ **[Download Latest Release from GitHub Releases](https://github.com/AbdulMoizAns/EduSaaS-Downloads/releases/latest)**
+👉 **[Download Latest Release from GitHub Releases](https://github.com/AbdulMoizAns/EduSaaS-Downloads/releases/latest)**
 
 ### Available Platforms
 | Product | Target OS | Architecture & Tech | Documentation |
@@ -24,10 +24,10 @@
 
 ---
 
-## ðŸ§© Explore the EduSaaS & NIZAAM Ecosystem
+## 🧩 Explore the EduSaaS & NIZAAM Ecosystem
 
-- ðŸ« **[EduSaaS Offline Showcase](https://github.com/AbdulMoizAns/EduSaaS-Offline-Showcase)** â€” Standalone Windows desktop School ERP case study
-- â˜ï¸ **[EduSaaS Enterprise Cloud Showcase](https://github.com/AbdulMoizAns/EduSaaS-Platform-Showcase)** â€” Multi-tenant cloud school management platform
-- âš¡ **[EduSaaS Lite Showcase](https://github.com/AbdulMoizAns/EduSaaS-Lite-Showcase)** â€” Lightweight edge-optimized QR attendance & school system
-- ðŸ›’ **[NIZAAM Cloud ERP & POS](https://github.com/AbdulMoizAns/Nizaam-ERP-Showcase)** â€” Next.js 15 & Turso retail POS ecosystem
-- ðŸŒ **Developer Portfolio:** [abdulmoizans.netlify.app](https://abdulmoizans.netlify.app/) Â· **Support:** `support@edusaas.site`
+- 🏫 **[EduSaaS Offline Showcase](https://github.com/AbdulMoizAns/EduSaaS-Offline-Showcase)** — Standalone Windows desktop School ERP case study
+- ☁️ **[EduSaaS Enterprise Cloud Showcase](https://github.com/AbdulMoizAns/EduSaaS-Platform-Showcase)** — Multi-tenant cloud school management platform
+- ⚡ **[EduSaaS Lite Showcase](https://github.com/AbdulMoizAns/EduSaaS-Lite-Showcase)** — Lightweight edge-optimized QR attendance & school system
+- 🛒 **[NIZAAM Cloud ERP & POS](https://github.com/AbdulMoizAns/Nizaam-ERP-Showcase)** — Next.js 15 & Turso retail POS ecosystem
+- 🌐 **Developer Portfolio:** [abdulmoizans.netlify.app](https://abdulmoizans.netlify.app/) · **Support:** `support@edusaas.site`
